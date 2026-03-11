@@ -1,0 +1,21 @@
+﻿export const level2 = {
+  name: 'Level 2: Loop District',
+  length: 5200,
+  segments: [
+    { type: 'flat', x: 0, width: 600 },
+    { type: 'ramp_up', x: 600, width: 200, heightDelta: 150 },
+    { type: 'gap', x: 800, width: 140 },
+    { type: 'ramp_down', x: 940, width: 240, heightDelta: 160 },
+    { type: 'hill', x: 1180, width: 480, height: 220 },
+    { type: 'loop', x: 1660, radius: 180 },
+    { type: 'flat', x: 2260, width: 500 },
+    { type: 'ramp_up', x: 2760, width: 220, heightDelta: 180 },
+    { type: 'gap', x: 2980, width: 220 },
+    { type: 'ramp_down', x: 3200, width: 260, heightDelta: 190 },
+    { type: 'hill', x: 3460, width: 520, height: 260 },
+    { type: 'flat', x: 3980, width: 1220 },
+  ],
+  coins: [260, 520, 980, 1280, 1700, 2000, 2400, 2680, 3100, 3440, 3800, 4200, 4700],
+  stars: [2100, 3600],
+  nitros: [1400, 3300, 4500],
+};

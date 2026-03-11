@@ -1,0 +1,62 @@
+﻿// Tunable constants for the game.
+export const CONSTANTS = {
+  GRAVITY: 1200,
+  DT_MAX: 1 / 30,
+  BIKE_MASS: 80,
+  BIKE_INERTIA: 1400,
+  WHEEL_MASS: 12,
+  WHEEL_RADIUS: 20,
+  WHEEL_FRICTION: 1.2,
+  WHEEL_BOUNCE: 0.1,
+  SUSPENSION_STIFFNESS: 4200,
+  SUSPENSION_DAMPING: 420,
+  CHASSIS_LENGTH: 90,
+  CHASSIS_HEIGHT: 28,
+  CHASSIS_CLEARANCE: 18,
+  ENGINE_FORCE: 2800,
+  BRAKE_FORCE: 2200,
+  AIR_TORQUE: 900,
+  GROUND_TORQUE: 1400,
+  MAX_LEAN_RAD: Math.PI * 0.42,
+  CRASH_ANGLE_RAD: Math.PI * 0.42,
+  CAMERA_LERP: 0.08,
+  CAMERA_LOOK_AHEAD: 220,
+  FLIP_BONUS: 250,
+  PERFECT_LAND_BONUS: 200,
+  STAR_MULTIPLIER: 1.6,
+  STAR_DURATION: 5,
+  NITRO_FORCE: 5200,
+  NITRO_DURATION: 2,
+  COIN_VALUE: 25,
+  FPS_TARGET: 60,
+};
+
+export const GameState = Object.freeze({
+  MENU: 'MENU',
+  PLAYING: 'PLAYING',
+  PAUSED: 'PAUSED',
+  WIN: 'WIN',
+  GAMEOVER: 'GAMEOVER',
+});
+
+export const Colors = Object.freeze({
+  SKY_TOP: '#0b0b1a',
+  SKY_BOTTOM: '#1a0b2e',
+  TERRAIN_FILL: '#0f1c2e',
+  TERRAIN_STROKE: '#2fffe2',
+  BIKE_MAIN: '#6bf2ff',
+  BIKE_ACCENT: '#ff52c7',
+  HUD: '#e8f7ff',
+  COIN: '#ffd34d',
+  STAR: '#7fff8a',
+  NITRO: '#5f8cff',
+  CRASH: '#ff4f4f',
+});
+
+export const InputActions = Object.freeze({
+  ACCEL: 'ACCEL',
+  BRAKE: 'BRAKE',
+  LEAN_FWD: 'LEAN_FWD',
+  LEAN_BACK: 'LEAN_BACK',
+  PAUSE: 'PAUSE',
+});

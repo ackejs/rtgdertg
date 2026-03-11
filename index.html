@@ -1,0 +1,86 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Neon Rider Stunt</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui-root">
+    <div id="boot-status" class="boot-status">Loading game…</div>
+    <div id="main-menu" class="screen active">
+      <div class="title">NEON RIDER</div>
+      <div class="subtitle">Stunt Bike Racing</div>
+      <div class="menu-buttons">
+        <button id="play-btn">PLAY</button>
+        <button id="scores-btn">BEST SCORES</button>
+      </div>
+      <div id="scores-panel" class="panel hidden"></div>
+      <div class="bike-silhouette"></div>
+    </div>
+
+    <div id="hud" class="hud hidden">
+      <div class="hud-left">
+        <div id="hud-level">Level 1</div>
+        <div id="hud-timer">00:00</div>
+      </div>
+      <div class="hud-center">
+        <div id="hud-combo" class="combo">Flip x1</div>
+      </div>
+      <div class="hud-right">
+        <div id="hud-score">0</div>
+        <div id="hud-coins">0</div>
+      </div>
+      <div id="minimap"></div>
+    </div>
+
+    <div id="pause-screen" class="screen hidden">
+      <div class="title">Paused</div>
+      <div class="menu-buttons">
+        <button id="resume-btn">Resume</button>
+        <button id="restart-btn">Restart</button>
+        <button id="menu-btn">Main Menu</button>
+      </div>
+    </div>
+
+    <div id="win-screen" class="screen hidden">
+      <div class="title">Finish!</div>
+      <div id="win-stats" class="panel"></div>
+      <div class="menu-buttons">
+        <button id="next-level-btn">Next Level</button>
+        <button id="win-menu-btn">Main Menu</button>
+      </div>
+    </div>
+
+    <div id="gameover-screen" class="screen hidden">
+      <div class="title">CRASHED!</div>
+      <div id="gameover-stats" class="panel"></div>
+      <div class="menu-buttons">
+        <button id="retry-btn">Retry</button>
+        <button id="gameover-menu-btn">Main Menu</button>
+      </div>
+    </div>
+
+    <div id="touch-controls" class="hidden">
+      <button id="touch-brake" class="touch-btn">BRAKE</button>
+      <button id="touch-accelerate" class="touch-btn">GAS</button>
+      <button id="touch-lean-back" class="touch-btn">LEAN</button>
+      <button id="touch-lean-fwd" class="touch-btn">LEAN</button>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+  <script type="module" src="game.js"></script>
+  <script>
+    setTimeout(() => {
+      const el = document.getElementById('boot-status');
+      if (!el) return;
+      if (!window.__gameReady) {
+        el.textContent = 'Game failed to init. Check console and server.';
+        el.classList.add('error');
+      }
+    }, 1500);
+  </script>
+</body>
+</html>

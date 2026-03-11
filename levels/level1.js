@@ -1,0 +1,21 @@
+﻿export const level1 = {
+  name: 'Level 1: Neon Hills',
+  length: 3800,
+  segments: [
+    { type: 'flat', x: 0, width: 500 },
+    { type: 'hill', x: 500, width: 400, height: 120 },
+    { type: 'ramp_up', x: 900, width: 180, heightDelta: 120 },
+    { type: 'gap', x: 1080, width: 120 },
+    { type: 'ramp_down', x: 1200, width: 220, heightDelta: 130 },
+    { type: 'flat', x: 1420, width: 380 },
+    { type: 'hill', x: 1800, width: 420, height: 150 },
+    { type: 'ramp_up', x: 2220, width: 180, heightDelta: 140 },
+    { type: 'gap', x: 2400, width: 100 },
+    { type: 'flat', x: 2500, width: 500 },
+    { type: 'ramp_down', x: 3000, width: 200, heightDelta: 110 },
+    { type: 'flat', x: 3200, width: 600 },
+  ],
+  coins: [200, 360, 740, 980, 1350, 1600, 2000, 2300, 2600, 2900, 3300],
+  stars: [1500, 2700],
+  nitros: [2100],
+};
